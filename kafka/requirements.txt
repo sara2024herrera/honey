@@ -1,0 +1,5 @@
+kafka-python
+elasticsearch>=7.17.0,<8.0.0
+scikit-learn
+pandas
+numpy
